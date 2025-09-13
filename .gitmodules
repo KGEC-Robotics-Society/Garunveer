@@ -1,0 +1,3 @@
+[submodule "HITNET-Stereo-Depth-estimation"]
+	path = HITNET-Stereo-Depth-estimation
+	url = https://github.com/ibaiGorordo/HITNET-Stereo-Depth-estimation.git
